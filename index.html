@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Jaya Sri Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        nav {
+            background-color: white;
+            padding: 15px;
+        }
+
+        nav h2 {
+            display: inline;
+        }
+
+        nav ul {
+            list-style: none;
+            float: right;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-left: 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            margin-bottom: 20px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background-color: white;
+            border: 1px solid gray;
+            padding: 5px 10px;
+            margin: 5px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: blue;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background-color: white;
+            border: 1px solid lightgray;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            margin-bottom: 10px;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            border: 1px solid lightgray;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            background-color: black;
+            color: white;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+        <h2>JayaSri</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero" id="home">
+        <h1>Hello, I'm Peram Jaya Sri</h1>
+
+        <p>B.Tech Student and Aspiring Developer</p>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Java</span>
+            <span>Python</span>
+        </div>
+
+        <a href="#experience" class="btn">View Experience</a>
+    </div>
+
+    <section id="experience">
+
+        <h2>My Experience</h2>
+
+        <div class="card">
+            <h3>MERN Stack Internship</h3>
+            <p><b>TFI Company</b></p>
+            <p>
+                Learning MERN Stack and creating web applications using
+                MongoDB, Express, React and Node.js.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Machine Learning Internship</h3>
+            <p><b>Winz Education</b></p>
+            <p>
+                Learning Machine Learning concepts and working on Python projects.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p><b>Personal Project</b></p>
+            <p>
+                Created my own portfolio website using HTML and CSS.
+            </p>
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Message</label>
+            <textarea rows="5" placeholder="Enter your message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Peram Jaya Sri</ip>
+    </footer>
+
+</body>
+
+</html>
